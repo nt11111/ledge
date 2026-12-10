@@ -12,6 +12,7 @@ Ledge sits in the notch at the top of your screen and stays out of the way until
 - **Shelf:** drag files onto the notch to keep them for later. New screenshots can land there too, and you can AirDrop from it.
 - **Clipboard:** the last things you copied, ready to paste again.
 - **Music:** play, pause and skip in Music or Spotify, with the album cover.
+- **Pop-outs:** the notch stretches out for a moment when you plug in the charger, change the volume or connect AirPods, and shows a dot while an app uses your microphone or camera.
 - **Timer, Meetings, Mirror and Claude Code:** countdowns, your next meeting with a Join button, a quick camera check, and a heads-up when a Claude Code session needs you.
 
 Everything stays on your Mac. No account, no tracking.
