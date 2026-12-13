@@ -14,6 +14,7 @@ Ledge sits in the notch at the top of your screen and stays out of the way until
 - **Music:** play, pause and skip in Music or Spotify, with the album cover.
 - **Pop-outs:** the notch stretches out for a moment when you plug in the charger, change the volume or connect AirPods, and shows a dot while an app uses your microphone or camera.
 - **Lock screen widgets:** music with its controls, a running timer and your battery, right on the lock screen.
+- **Ask:** chat with Claude from the notch using your own Anthropic API key. Press ⌃⌥A to ask about what's on your screen. During a call, Ledge can listen, spot questions people ask you, and show a short suggested answer, using what you've told it about yourself.
 - **Timer, Meetings, Mirror and Claude Code:** countdowns, your next meeting with a Join button, a quick camera check, and a heads-up when a Claude Code session needs you.
 
 Everything stays on your Mac. No account, no tracking.
@@ -44,4 +45,4 @@ Ledge needs macOS 14 or later. It works best on a MacBook with a notch, but runs
 
 ## Privacy
 
-Ledge has no accounts, analytics or tracking. It goes online for two things only: downloading Spotify album covers from Spotify, and checking this page once a day for a newer version (you can turn that off in Settings › About).
+Ledge has no accounts, analytics or tracking. It goes online for two things only: downloading Spotify album covers from Spotify, and checking this page once a day for a newer version (you can turn that off in Settings › About). If you use Ask, your questions (plus any screenshot you send, and the About you and meeting notes you've written) go straight from your Mac to Anthropic with your own API key. Meeting audio is turned into text on your Mac and never recorded or uploaded; only the questions and a few minutes of transcript are sent. Some places require everyone on a call to agree before it's transcribed, so check the rules where you are.
