@@ -35,13 +35,13 @@ Ledge needs macOS 14 or later. It works best on a MacBook with a notch, but runs
 - Rest your pointer on the notch, or swipe down on it with two fingers, to open the panel.
 - Switch tools with the tabs on the left, or swipe sideways with two fingers.
 - Drag files onto the notch to keep them on the shelf.
-- Open Settings from the L icon in the menu bar. You can turn off any tool you don't use.
+- Open Settings from the L icon in the menu bar. If the icon is hidden behind the notch, open Ledge again from Applications or Spotlight and Settings appears. You can turn off any tool you don't use.
 
 **Permissions.** Ledge asks for the microphone, calendar, camera and so on only when you first use a feature that needs them. Speech, your calendar and your camera never leave your Mac.
 
-**Updates.** When a new version comes out, a dot appears on the L icon in the menu bar. Click it, download the new version, and drag it into Applications again, choosing **Replace**. Your settings and shelf are kept. Each new version needs the Open Anyway step once.
+**Updates.** When a new version comes out, a dot appears on the L icon in the menu bar. Click it and download the new version. Quit Ledge (from the L icon or Settings › About), then drag the new one into Applications, choosing **Replace**. Your settings and shelf are kept. Each new version needs the Open Anyway step once.
 
-**Removing it.** Quit Ledge from its menu bar icon, then drag it from Applications to the Trash.
+**Removing it.** Quit Ledge from its menu bar icon (or from Settings › About), then drag it from Applications to the Trash.
 
 ## Privacy
 
