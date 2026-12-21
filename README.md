@@ -44,9 +44,26 @@ Screenshots from Ledge 1.1 using sample meetings, messages and files.
 
 ![Shelf tab displaying recent downloads and stored files](screenshots/shelf.png)
 
-- Drop files onto the notch to keep them for later. New screenshots can also appear here, and you can AirDrop files from the shelf.
+- Drag files to the notch and drop them on an action. Pictures convert to JPG, PNG, HEIC or PDF, videos to MP4, and sound to M4A or WAV. You can also merge PDFs, shrink files, make a zip or send them with AirDrop.
+- Results land on the shelf and your originals stay as they were. Right-click a file on the shelf for the same conversions.
+
+![Dragging a photo to the notch shows tiles for converting, shrinking and zipping it](screenshots/file-actions.png)
+
+- Drop files on **Shelf** to keep them for later. New screenshots can also appear here, and you can AirDrop files from the shelf.
 - See recent downloads and their progress.
 - Switch to Clipboard to retrieve recent text, images and copied files.
+
+## Window layouts
+
+![Window layouts in the notch with the right half highlighted](screenshots/window-layouts.png)
+
+Drag a window to the notch and drop it on a layout: halves, thirds, two thirds, quarters or the whole screen. An outline shows where it will land. This is off until you turn on **Window layouts** in Settings › Panel, and macOS will ask you to allow Ledge Helper under Accessibility.
+
+With it on, these shortcuts move the front window:
+
+- **⌃⌥⌘←** and **⌃⌥⌘→** for the left and right half
+- **⌃⌥⌘↑** to fill the screen, and **⌃⌥⌘↓** to put the window back
+- **⌃⌥⌘1** to **⌃⌥⌘4** for the corners
 
 ## Across the notch
 
@@ -69,7 +86,7 @@ Ledge 1.1 requires **macOS 14 or later on Apple silicon**. Transcribing both sid
 
 - Rest your pointer at the notch or swipe down on it with two fingers to open the panel. On a display without a notch, use the top center of the screen.
 - Click a tab or swipe sideways with two fingers to move between tabs. Swipe up on the top band to close the panel.
-- Drag files to the notch to add them to the shelf.
+- Drag files to the notch to convert them or add them to the shelf.
 - Open Settings from the menu bar icon. If the icon is hidden, open Ledge again from Applications or Spotlight.
 - Run Capture Check in Settings before relying on the panel being hidden during a screen share.
 
@@ -81,6 +98,6 @@ Ledge 1.1 requires **macOS 14 or later on Apple silicon**. Transcribing both sid
 
 Ledge has no accounts, analytics or tracking. Calendar data, camera images and clipboard history stay on your Mac. Speech recognition runs on your Mac. When you use AI Assistant, your questions, meeting transcript text, saved context and screenshots you choose to send go straight to Anthropic using your API key, which Ledge stores in Keychain. If you turn on optional lyrics, song details are sent to LRCLIB. Ledge also fetches Spotify artwork and checks GitHub for updates.
 
-Ledge Helper reads brightness and accessory battery levels on your Mac. Optional notification banners require Accessibility permission. Audio recordings are never uploaded to Anthropic. Check local recording consent rules before using meeting listening.
+Ledge Helper reads brightness and accessory battery levels on your Mac. Optional notification banners and window layouts require Accessibility permission. File conversions run on your Mac. Audio recordings are never uploaded to Anthropic. Check local recording consent rules before using meeting listening.
 
 [Read the latest release notes](https://github.com/nt11111/ledge/releases/latest)
