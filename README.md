@@ -10,7 +10,11 @@ Ledge lives in the notch at the top of your screen. Rest your pointer on the not
 
 ## Four tabs
 
+Screenshots from Ledge 1.1 using sample meetings, messages and files.
+
 ### Home
+
+![Home tab with a calendar meeting, music, timer and agent notice](screenshots/home.png)
 
 - See your next calendar meeting, what's playing and your timer at a glance.
 - Control music from supported apps, including Apple Music, Spotify and browser media. Optional synced lyrics and Apple Music Up Next are available.
@@ -19,18 +23,26 @@ Ledge lives in the notch at the top of your screen. Rest your pointer on the not
 
 ### Meeting Helper
 
+![Meeting Helper showing the Prompter, speaker feedback and Keep Awake](screenshots/meeting-helper.png)
+
 - **Prompter** follows your voice, scrolls on its own or lets you scroll by hand. It also reads your Keynote and PowerPoint slide notes and shows speaking feedback.
 - **Mirror** lets you check your camera before a call.
 - The **Listen & Ask** ear button in the Prompter opens the shared AI Assistant and starts meeting listening when configured. You can return to the Prompter without clearing the assistant session.
 
 ### AI Assistant
 
+![AI Assistant tab showing a sample Claude conversation and Listen and Ask button](screenshots/ai-assistant.png)
+
 - Chat with Claude from the notch using your own Anthropic API key. Add it in Settings › AI Assistant.
 - Press **⌃⌥A** to ask about what's on your screen, or use the screenshot button beside the chat field.
 - Use **Listen & Ask** during a call to transcribe the audio on your Mac and get suggested answers to questions. Shorten an answer, ask for an example or request another version with one click.
 - The AI Assistant tab and the Prompter's ear button share the same chat, draft, answer history and listening session.
 
+![Shared live meeting assistant opened from the Prompter with a suggested answer](screenshots/listen-and-ask.png)
+
 ### Shelf
+
+![Shelf tab displaying recent downloads and stored files](screenshots/shelf.png)
 
 - Drop files onto the notch to keep them for later. New screenshots can also appear here, and you can AirDrop files from the shelf.
 - See recent downloads and their progress.
