@@ -4,46 +4,71 @@
 
 <p align="center">Your MacBook's notch, turned into a little workstation.</p>
 
-<p align="center"><a href="https://github.com/nt11111/ledge/releases/latest"><b>Download the latest version</b></a></p>
+<p align="center"><a href="https://github.com/nt11111/ledge/releases/latest"><b>Download Ledge for macOS</b></a></p>
 
-Ledge sits in the notch at the top of your screen and stays out of the way until you need it. Rest your pointer on the notch and a panel drops down with four tabs: Home, Present, Ask and Shelf. Between them they hold:
+Ledge lives in the notch at the top of your screen. Rest your pointer on the notch and a small panel opens with your meetings, music, notes, AI assistant and files.
 
-- **Home:** your next meeting, your music and a timer, side by side.
-- **Prompter:** a teleprompter only you can see. It scrolls by itself, follows your voice as you read, or shows your Keynote and PowerPoint presenter notes during a slideshow. A speaking coach shows your pace and filler words.
-- **Shelf:** drag files onto the notch to keep them for later. New screenshots can land there too, and you can AirDrop from it.
-- **Clipboard:** the last things you copied, ready to paste again.
-- **Music:** play, pause and skip in Music or Spotify, with the album cover.
-- **Pop-outs:** the notch stretches out for a moment when you plug in the charger, change the volume or connect AirPods, and shows a dot while an app uses your microphone or camera.
-- **Lock screen widgets:** music with its controls, a running timer and your battery, right on the lock screen.
-- **Ask:** chat with Claude from the notch using your own Anthropic API key. Press ⌃⌥A to ask about what's on your screen. During a call, Ledge can listen, spot questions people ask you, and show a short suggested answer in large text, using what you've told it about yourself. Ask for a shorter version, an example or a different answer with one click.
-- **Timer, Meetings, Mirror and Claude Code:** countdowns, your next meeting with a Join and listen button that opens the call and starts Ask listening, a quick camera check, and a heads-up when a Claude Code session needs you.
+## Four tabs
 
-No Ledge account and no tracking. Only Ask, which needs your own API key, sends anything to Claude.
+### Home
+
+- See your next calendar meeting, what's playing and your timer at a glance.
+- Control music from supported apps, including Apple Music, Spotify and browser media. Optional synced lyrics and Apple Music Up Next are available.
+- Open a meeting link or use **Join and listen** to join the call and start AI Assistant listening.
+- Check Claude Code and Codex session activity, usage and plan limits. Receive a notice when an agent finishes a long task.
+
+### Meeting Helper
+
+- **Prompter** follows your voice, scrolls on its own or lets you scroll by hand. It also reads your Keynote and PowerPoint slide notes and shows speaking feedback.
+- **Mirror** lets you check your camera before a call.
+- The **Listen & Ask** ear button in the Prompter opens the shared AI Assistant and starts meeting listening when configured. You can return to the Prompter without clearing the assistant session.
+
+### AI Assistant
+
+- Chat with Claude from the notch using your own Anthropic API key. Add it in Settings › AI Assistant.
+- Press **⌃⌥A** to ask about what's on your screen, or use the screenshot button beside the chat field.
+- Use **Listen & Ask** during a call to transcribe the audio on your Mac and get suggested answers to questions. Shorten an answer, ask for an example or request another version with one click.
+- The AI Assistant tab and the Prompter's ear button share the same chat, draft, answer history and listening session.
+
+### Shelf
+
+- Drop files onto the notch to keep them for later. New screenshots can also appear here, and you can AirDrop files from the shelf.
+- See recent downloads and their progress.
+- Switch to Clipboard to retrieve recent text, images and copied files.
+
+## Across the notch
+
+- **Keep Awake** is available on every tab. The coffee cup at the top right keeps your Mac awake until you switch it off. You can also press ⌃⌥K.
+- Mute or unmute your microphone from the top band, and pin the notch open with the pin button.
+- Get pop-outs for charging, battery, volume, connected audio devices and brightness. Ledge can also show accessory battery warnings, microphone or camera activity, and optional notification banners.
+- View music, a timer and battery on your lock screen. Your next meeting can appear there if you turn it on.
+- Use Ledge on external monitors and Macs without a notch. The panel can follow your pointer between displays, and you can choose which tools appear.
 
 ## Installing
 
-Ledge needs macOS 14 or later. It works best on a MacBook with a notch, but runs on any Mac.
+Ledge 1.1 requires **macOS 14 or later on Apple silicon**. Transcribing both sides of a meeting requires macOS 26 or later.
 
-1. **Download** `Ledge-1.1.dmg` from the [latest release](https://github.com/nt11111/ledge/releases/latest). It's under "Assets".
-2. **Install:** open the downloaded file and drag **Ledge** onto the **Applications** folder in the same window.
-3. **Open it once:** double-click Ledge in Applications. macOS will say it can't verify that Ledge is free of malware. That's because Ledge isn't registered with Apple yet, not because something is wrong. Click **Done**, not Move to Trash.
-4. **Allow it:** open **System Settings › Privacy & Security** and scroll down to the Security section. Next to the message about Ledge, click **Open Anyway**, then **Open Anyway** again, and enter your Mac password or use Touch ID.
-   - On macOS 14 (Sonoma) you can instead right-click Ledge in Applications, choose **Open**, then click **Open**.
-5. **You're in:** a short welcome guide explains the basics. After that, Ledge lives in the menu bar (look for a small L icon) and doesn't appear in the Dock.
+1. Download [Ledge-1.1.dmg](https://github.com/nt11111/ledge/releases/download/v1.1/Ledge-1.1.dmg).
+2. Open the disk image and drag **Ledge** into **Applications**.
+3. Double-click Ledge in Applications. If macOS blocks the launch, open **System Settings › Privacy & Security**, scroll to Security, and follow the **Open Anyway** prompt. Ledge is locally signed and has yet to be notarized by Apple.
+4. Follow the welcome guide. After setup, look for the small **L** icon in the menu bar.
 
-## Using it
+## Using Ledge
 
-- Rest your pointer on the notch, or swipe down on it with two fingers, to open the panel.
-- Switch with the four tabs on the left, or swipe sideways with two fingers.
-- Drag files onto the notch to keep them on the shelf.
-- Open Settings from the L icon in the menu bar. If the icon is hidden behind the notch, open Ledge again from Applications or Spotlight and Settings appears. You can turn off any tool you don't use.
+- Rest your pointer at the notch or swipe down on it with two fingers to open the panel. On a display without a notch, use the top center of the screen.
+- Click a tab or swipe sideways with two fingers to move between tabs. Swipe up on the top band to close the panel.
+- Drag files to the notch to add them to the shelf.
+- Open Settings from the menu bar icon. If the icon is hidden, open Ledge again from Applications or Spotlight.
+- Run Capture Check in Settings before relying on the panel being hidden during a screen share.
 
-**Permissions.** Ledge asks for the microphone, calendar, camera and so on only when you first use a feature that needs them. Sound, your calendar and your camera picture never leave your Mac. If you use Ask, the text of your questions and meetings goes to Anthropic, as explained under Privacy.
+**Updates.** Ledge checks GitHub for new versions once a day. When a newer version is available, an indicator appears on the menu bar icon. Quit Ledge before replacing it in Applications. For revisions that share the same version number, download the installer again manually.
 
-**Updates.** When a new version comes out, a dot appears on the L icon in the menu bar. Click it and download the new version. Quit Ledge (from the L icon or Settings › About), then drag the new one into Applications, choosing **Replace**. Your settings and shelf are kept. Each new version needs the Open Anyway step once.
-
-**Removing it.** Quit Ledge from its menu bar icon (or from Settings › About), then drag it from Applications to the Trash.
+**Removing Ledge.** Quit it from the menu bar or Settings › About, then drag it from Applications to the Trash.
 
 ## Privacy
 
-Ledge has no accounts, analytics or tracking. It goes online by itself for two things: downloading Spotify album covers from Spotify, and checking this page once a day for a newer version (you can turn that off in Settings › About). If you use Ask, your questions (plus any screenshot you send, and the About you and meeting notes you've written) go straight from your Mac to Anthropic with your own API key. Meeting audio is turned into text on your Mac and never recorded or uploaded; while Ledge is listening, what the other people say is sent as text with the last few minutes of transcript, so Claude can spot questions. Some places require everyone on a call to agree before it's transcribed, so check the rules where you are.
+Ledge has no accounts, analytics or tracking. Calendar data, camera images and clipboard history stay on your Mac. Speech recognition runs on your Mac. When you use AI Assistant, your questions, meeting transcript text, saved context and screenshots you choose to send go straight to Anthropic using your API key, which Ledge stores in Keychain. If you turn on optional lyrics, song details are sent to LRCLIB. Ledge also fetches Spotify artwork and checks GitHub for updates.
+
+Ledge Helper reads brightness and accessory battery levels on your Mac. Optional notification banners require Accessibility permission. Audio recordings are never uploaded to Anthropic. Check local recording consent rules before using meeting listening.
+
+[Read the latest release notes](https://github.com/nt11111/ledge/releases/latest)
