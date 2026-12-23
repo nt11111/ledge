@@ -4,7 +4,7 @@
 
 <p align="center">Your MacBook's notch, turned into a little workstation.</p>
 
-<p align="center"><a href="https://github.com/nt11111/ledge/releases/latest"><b>Download Tinfish for macOS</b></a></p>
+<p align="center"><a href="https://github.com/nt11111/tinfish/releases/latest"><b>Download Tinfish for macOS</b></a></p>
 
 Tinfish lives in the notch at the top of your screen. Rest your pointer on the notch and a small panel opens with your meetings, music, notes, files and Marlin, your AI assistant.
 
@@ -81,7 +81,7 @@ With it on, these shortcuts move the front window:
 
 Tinfish 1.1 requires **macOS 14 or later on Apple silicon**. Transcribing both sides of a meeting requires macOS 26 or later.
 
-1. Download [Tinfish-1.1.dmg](https://github.com/nt11111/ledge/releases/download/v1.1/Tinfish-1.1.dmg).
+1. Download [Tinfish-1.1.dmg](https://github.com/nt11111/tinfish/releases/download/v1.1/Tinfish-1.1.dmg).
 2. Open the disk image and drag **Tinfish** into **Applications**.
 3. Double-click Tinfish in Applications. If macOS blocks the launch, open **System Settings › Privacy & Security**, scroll to Security, and follow the **Open Anyway** prompt. Tinfish is locally signed and has yet to be notarized by Apple.
 4. Follow the welcome guide. After setup, look for the small fish-in-a-tin icon in the menu bar.
@@ -110,4 +110,4 @@ Tinfish has no accounts, analytics or tracking. Calendar data, camera images and
 
 Tinfish Helper reads brightness and accessory battery levels on your Mac. Optional notification banners and window layouts require Accessibility permission. File conversions run on your Mac. Audio recordings are never uploaded to Anthropic. Check local recording consent rules before using meeting listening.
 
-[Read the latest release notes](https://github.com/nt11111/ledge/releases/latest)
+[Read the latest release notes](https://github.com/nt11111/tinfish/releases/latest)
