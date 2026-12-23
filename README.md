@@ -1,16 +1,18 @@
-<p align="center"><img src="icon.png" width="128" alt="Ledge app icon"></p>
+<p align="center"><img src="icon.png" width="128" alt="Tinfish app icon"></p>
 
-<h1 align="center">Ledge</h1>
+<h1 align="center">Tinfish</h1>
 
 <p align="center">Your MacBook's notch, turned into a little workstation.</p>
 
-<p align="center"><a href="https://github.com/nt11111/ledge/releases/latest"><b>Download Ledge for macOS</b></a></p>
+<p align="center"><a href="https://github.com/nt11111/ledge/releases/latest"><b>Download Tinfish for macOS</b></a></p>
 
-Ledge lives in the notch at the top of your screen. Rest your pointer on the notch and a small panel opens with your meetings, music, notes, AI assistant and files.
+Tinfish lives in the notch at the top of your screen. Rest your pointer on the notch and a small panel opens with your meetings, music, notes, files and Marlin, your AI assistant.
+
+**Tinfish used to be called Ledge.** If you have Ledge, see [Moving from Ledge](#moving-from-ledge).
 
 ## Four tabs
 
-Screenshots from Ledge 1.1 using sample meetings, messages and files.
+Screenshots from Tinfish 1.1 using sample meetings, messages and files.
 
 ### Home
 
@@ -18,7 +20,7 @@ Screenshots from Ledge 1.1 using sample meetings, messages and files.
 
 - See your next calendar meeting, what's playing and your timer at a glance.
 - Control music from supported apps, including Apple Music, Spotify and browser media. Optional synced lyrics and Apple Music Up Next are available.
-- Open a meeting link or use **Join and listen** to join the call and start AI Assistant listening.
+- Open a meeting link or use **Join and listen** to join the call and have Marlin listen.
 - Check Claude Code and Codex session activity, usage and plan limits. Receive a notice when an agent finishes a long task.
 
 ### Meeting Helper
@@ -27,16 +29,18 @@ Screenshots from Ledge 1.1 using sample meetings, messages and files.
 
 - **Prompter** follows your voice, scrolls on its own or lets you scroll by hand. It also reads your Keynote and PowerPoint slide notes and shows speaking feedback.
 - **Mirror** lets you check your camera before a call.
-- The **Listen & Ask** ear button in the Prompter opens the shared AI Assistant and starts meeting listening when configured. You can return to the Prompter without clearing the assistant session.
+- The **Listen & Ask** ear button in the Prompter opens Marlin and starts meeting listening when configured. You can return to the Prompter without clearing your chat with Marlin.
 
-### AI Assistant
+### Marlin
 
-![AI Assistant tab showing a sample Claude conversation and Listen and Ask button](screenshots/ai-assistant.png)
+Marlin is the AI assistant: a marlin with a mullet, powered by Claude.
 
-- Chat with Claude from the notch using your own Anthropic API key. Add it in Settings › AI Assistant.
+![Marlin tab showing a sample conversation and the Listen and Ask button](screenshots/marlin.png)
+
+- Chat with Marlin from the notch using your own Anthropic API key. Add it in Settings › Marlin.
 - Press **⌃⌥A** to ask about what's on your screen, or use the screenshot button beside the chat field.
 - Use **Listen & Ask** during a call to transcribe the audio on your Mac and get suggested answers to questions. Shorten an answer, ask for an example or request another version with one click.
-- The AI Assistant tab and the Prompter's ear button share the same chat, draft, answer history and listening session.
+- The Marlin tab and the Prompter's ear button share the same chat, draft, answer history and listening session.
 
 ![Shared live meeting assistant opened from the Prompter with a suggested answer](screenshots/listen-and-ask.png)
 
@@ -57,7 +61,7 @@ Screenshots from Ledge 1.1 using sample meetings, messages and files.
 
 ![Window layouts in the notch with the right half highlighted](screenshots/window-layouts.png)
 
-Drag a window to the notch and drop it on a layout: halves, thirds, two thirds, quarters or the whole screen. An outline shows where it will land. This is off until you turn on **Window layouts** in Settings › Panel, and macOS will ask you to allow Ledge Helper under Accessibility.
+Drag a window to the notch and drop it on a layout: halves, thirds, two thirds, quarters or the whole screen. An outline shows where it will land. This is off until you turn on **Window layouts** in Settings › Panel, and macOS will ask you to allow Tinfish Helper under Accessibility.
 
 With it on, these shortcuts move the front window:
 
@@ -69,35 +73,41 @@ With it on, these shortcuts move the front window:
 
 - **Keep Awake** is available on every tab. The coffee cup at the top right keeps your Mac awake until you switch it off. You can also press ⌃⌥K.
 - Mute or unmute your microphone from the top band, and pin the notch open with the pin button.
-- Get pop-outs for charging, battery, volume, connected audio devices and brightness. Ledge can also show accessory battery warnings, microphone or camera activity, and optional notification banners.
+- Get pop-outs for charging, battery, volume, connected audio devices and brightness. Tinfish can also show accessory battery warnings, microphone or camera activity, and optional notification banners.
 - View music, a timer and battery on your lock screen. Your next meeting can appear there if you turn it on.
-- Use Ledge on external monitors and Macs without a notch. The panel can follow your pointer between displays, and you can choose which tools appear.
+- Use Tinfish on external monitors and Macs without a notch. The panel can follow your pointer between displays, and you can choose which tools appear.
 
 ## Installing
 
-Ledge 1.1 requires **macOS 14 or later on Apple silicon**. Transcribing both sides of a meeting requires macOS 26 or later.
+Tinfish 1.1 requires **macOS 14 or later on Apple silicon**. Transcribing both sides of a meeting requires macOS 26 or later.
 
-1. Download [Ledge-1.1.dmg](https://github.com/nt11111/ledge/releases/download/v1.1/Ledge-1.1.dmg).
-2. Open the disk image and drag **Ledge** into **Applications**.
-3. Double-click Ledge in Applications. If macOS blocks the launch, open **System Settings › Privacy & Security**, scroll to Security, and follow the **Open Anyway** prompt. Ledge is locally signed and has yet to be notarized by Apple.
-4. Follow the welcome guide. After setup, look for the small **L** icon in the menu bar.
+1. Download [Tinfish-1.1.dmg](https://github.com/nt11111/ledge/releases/download/v1.1/Tinfish-1.1.dmg).
+2. Open the disk image and drag **Tinfish** into **Applications**.
+3. Double-click Tinfish in Applications. If macOS blocks the launch, open **System Settings › Privacy & Security**, scroll to Security, and follow the **Open Anyway** prompt. Tinfish is locally signed and has yet to be notarized by Apple.
+4. Follow the welcome guide. After setup, look for the small fish-in-a-tin icon in the menu bar.
 
-## Using Ledge
+## Moving from Ledge
+
+1. Quit Ledge from its menu bar icon.
+2. Drag Ledge from Applications to the Trash. The two apps share the same settings, so keep only one.
+3. Install Tinfish as above. Your settings, shelf and saved API key carry over. macOS may ask you to allow some permissions again.
+
+## Using Tinfish
 
 - Rest your pointer at the notch or swipe down on it with two fingers to open the panel. On a display without a notch, use the top center of the screen.
 - Click a tab or swipe sideways with two fingers to move between tabs. Swipe up on the top band to close the panel.
 - Drag files to the notch to convert them or add them to the shelf.
-- Open Settings from the menu bar icon. If the icon is hidden, open Ledge again from Applications or Spotlight.
+- Open Settings from the menu bar icon. If the icon is hidden, open Tinfish again from Applications or Spotlight.
 - Run Capture Check in Settings before relying on the panel being hidden during a screen share.
 
-**Updates.** Ledge checks GitHub for new versions once a day. When a newer version is available, an indicator appears on the menu bar icon. Quit Ledge before replacing it in Applications. For revisions that share the same version number, download the installer again manually.
+**Updates.** Tinfish checks GitHub for new versions once a day. When a newer version is available, an indicator appears on the menu bar icon. Quit Tinfish before replacing it in Applications. For revisions that share the same version number, download the installer again manually.
 
-**Removing Ledge.** Quit it from the menu bar or Settings › About, then drag it from Applications to the Trash.
+**Removing Tinfish.** Quit it from the menu bar or Settings › About, then drag it from Applications to the Trash.
 
 ## Privacy
 
-Ledge has no accounts, analytics or tracking. Calendar data, camera images and clipboard history stay on your Mac. Speech recognition runs on your Mac. When you use AI Assistant, your questions, meeting transcript text, saved context and screenshots you choose to send go straight to Anthropic using your API key, which Ledge stores in Keychain. If you turn on optional lyrics, song details are sent to LRCLIB. Ledge also fetches Spotify artwork and checks GitHub for updates.
+Tinfish has no accounts, analytics or tracking. Calendar data, camera images and clipboard history stay on your Mac. Speech recognition runs on your Mac. When you use Marlin, your questions, meeting transcript text, saved context and screenshots you choose to send go straight to Anthropic using your API key, which Tinfish stores in Keychain. If you turn on optional lyrics, song details are sent to LRCLIB. Tinfish also fetches Spotify artwork and checks GitHub for updates.
 
-Ledge Helper reads brightness and accessory battery levels on your Mac. Optional notification banners and window layouts require Accessibility permission. File conversions run on your Mac. Audio recordings are never uploaded to Anthropic. Check local recording consent rules before using meeting listening.
+Tinfish Helper reads brightness and accessory battery levels on your Mac. Optional notification banners and window layouts require Accessibility permission. File conversions run on your Mac. Audio recordings are never uploaded to Anthropic. Check local recording consent rules before using meeting listening.
 
 [Read the latest release notes](https://github.com/nt11111/ledge/releases/latest)
