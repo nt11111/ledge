@@ -6,22 +6,24 @@
 
 <p align="center"><a href="https://github.com/nt11111/tinfish/releases/latest"><b>Download Tinfish for macOS</b></a></p>
 
-Tinfish lives in the notch at the top of your screen. Rest your pointer on the notch and a small panel opens with your meetings, music, notes, files and Marlin, your AI assistant.
+Tinfish lives in the notch at the top of your screen. Rest your pointer on the notch and Marlin peeks out with one line about what's going on. Click, and the panel opens with your meetings, music, notes, files and Marlin, your AI assistant.
+
+![Marlin peeking out of the notch with the next meeting and a Join button](screenshots/peek.png)
 
 **Tinfish used to be called Ledge.** If you have Ledge, see [Moving from Ledge](#moving-from-ledge).
 
-## Four tabs
+## Five tabs
 
 Screenshots from Tinfish 1.1 using sample meetings, messages and files.
 
-### Home
+### Today
 
-![Home tab with a calendar meeting, music, timer and agent notice](screenshots/home.png)
+![Today tab with music, the next meeting, Claude usage and a focus timer](screenshots/today.png)
 
-- See your next calendar meeting, what's playing and your timer at a glance.
+- Your next meeting shows in large numbers, with a **Join now** button. The ear button beside it joins the call and has Marlin listen.
 - Control music from supported apps, including Apple Music, Spotify and browser media. Optional synced lyrics and Apple Music Up Next are available.
-- Open a meeting link or use **Join and listen** to join the call and have Marlin listen.
-- Check Claude Code and Codex session activity, usage and plan limits. Receive a notice when an agent finishes a long task.
+- Start a timer and watch Marlin swim toward the hook as it runs down.
+- Click a tile to open the full tool, or drag the panel's corner to change its size. The tiles rearrange to fit.
 
 ### Meeting Helper
 
@@ -55,7 +57,37 @@ Marlin is the AI assistant: a marlin with a mullet, powered by Claude.
 
 - Drop files on **Shelf** to keep them for later. New screenshots can also appear here, and you can AirDrop files from the shelf.
 - See recent downloads and their progress.
-- Switch to Clipboard to retrieve recent text, images and copied files.
+- Clipboard history sits beside your files, with recent text, images and copied files.
+
+### Agents
+
+![Agents tab with two sessions and usage limits for Claude and Codex](screenshots/agents.png)
+
+- See which Claude Code and Codex sessions are working, finished or waiting for you.
+- Check your usage and when your limits reset. Get a notice when an agent finishes a long task.
+- Claude Code needs a one-time setup, explained in Settings › Claude Code.
+
+## Things the notch does on its own
+
+You don't have to open the panel for these. They're on from the start, and each one can be turned off in Settings › Panel.
+
+**Slide to set a timer.** Slide two fingers sideways over the notch, like turning a dial, and lift to start. A thin line of light then runs around the notch as time passes.
+
+![A dial under the notch set to 25 minutes](screenshots/timer-dial.png)
+
+**Hold to talk.** Press and hold the notch, say "remind me to call Sam at four" or "timer for ten minutes", and let go. Your speech is turned into text on your Mac.
+
+![Marlin hearing a reminder while the notch is held](screenshots/hold-to-talk.png)
+
+**Smart copy.** Copy a date, a parcel number or a color, and one useful button drops out for four seconds. This needs clipboard history to be on.
+
+![A copied dinner date with an Add to calendar button](screenshots/smart-copy.png)
+
+**While you were away.** After ten minutes or more with the screen off or locked, the notch tells you once what changed.
+
+![A welcome back summary with a finished session, a new file and the next meeting](screenshots/welcome-back.png)
+
+**Marlin naps in Low Power Mode.** On battery in Low Power Mode, nothing in Tinfish moves and it checks things less often.
 
 ## Window layouts
 
@@ -94,7 +126,7 @@ Tinfish 1.1 requires **macOS 14 or later on Apple silicon**. Transcribing both s
 
 ## Using Tinfish
 
-- Rest your pointer at the notch or swipe down on it with two fingers to open the panel. On a display without a notch, use the top center of the screen.
+- Rest your pointer at the notch and click to open the panel, or swipe down on it with two fingers. On a display without a notch, use the top center of the screen.
 - Click a tab or swipe sideways with two fingers to move between tabs. Swipe up on the top band to close the panel.
 - Drag files to the notch to convert them or add them to the shelf.
 - Open Settings from the menu bar icon. If the icon is hidden, open Tinfish again from Applications or Spotlight.
@@ -106,7 +138,7 @@ Tinfish 1.1 requires **macOS 14 or later on Apple silicon**. Transcribing both s
 
 ## Privacy
 
-Tinfish has no accounts, analytics or tracking. Calendar data, camera images and clipboard history stay on your Mac. Speech recognition runs on your Mac. When you use Marlin, your questions, meeting transcript text, saved context and screenshots you choose to send go straight to Anthropic using your API key, which Tinfish stores in Keychain. If you turn on optional lyrics, song details are sent to LRCLIB. Tinfish also fetches Spotify artwork and checks GitHub for updates.
+Tinfish has no accounts, analytics or tracking. Calendar data, camera images and clipboard history stay on your Mac. Speech recognition runs on your Mac. Reminders and events you ask for are added on your Mac. When you use Marlin, your questions, meeting transcript text, saved context and screenshots you choose to send go straight to Anthropic using your API key, which Tinfish stores in Keychain. If you turn on optional lyrics, song details are sent to LRCLIB. Tinfish also fetches Spotify artwork and checks GitHub for updates.
 
 Tinfish Helper reads brightness and accessory battery levels on your Mac. Optional notification banners and window layouts require Accessibility permission. File conversions run on your Mac. Audio recordings are never uploaded to Anthropic. Check local recording consent rules before using meeting listening.
 
